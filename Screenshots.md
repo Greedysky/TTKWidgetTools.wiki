@@ -49,11 +49,11 @@
 ### GrabItemWidget (拉伸控件)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Label/grabItemWidget/res/demo.jpg?raw=true)
 
-### FuntionAnimationHWidget (标题控件)
-![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Title/funtionAnimationHWidget/res/demo.gif?raw=true)
+### FunctionAnimationHWidget (标题控件)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Title/functionAnimationHWidget/res/demo.gif?raw=true)
 
-### FuntionAnimationVWidget (标题控件)
-![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Title/funtionAnimationVWidget/res/demo.gif?raw=true)
+### FunctionAnimationVWidget (标题控件)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Title/functionAnimationVWidget/res/demo.gif?raw=true)
 
 ### MoveDialog (可移动对话框)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Window/moveDialog/res/demo.gif?raw=true)
