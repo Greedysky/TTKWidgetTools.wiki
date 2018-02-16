@@ -1,6 +1,9 @@
 ### StackedAnimationWidget (QStackedWidget切换时动画控件)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Widget/stackedAnimationWidget/res/demo.gif?raw=true)
 
+### PictureFlowWidget(图片Cover Flow)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Widget/pictureFlowWidget/res/demo.gif?raw=true)
+
 ### TransitionAnimationLabel (QLabel设置pixmap时过渡动画控件)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Label/transitionAnimationLabel/res/demo.gif?raw=true)
 
@@ -60,6 +63,9 @@
 
 ### FunctionListVWidget(标题控件)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Title/functionListVWidget/res/demo.gif?raw=true)
+
+### FunctionToolboxWidget(标题控件)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Title/functionToolboxWidget/res/demo.gif?raw=true)
 
 ### MoveDialog (可移动对话框)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Window/moveDialog/res/demo.gif?raw=true)
