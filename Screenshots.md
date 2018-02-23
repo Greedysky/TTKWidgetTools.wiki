@@ -99,3 +99,16 @@
 
 ### CircularProgressWidget (CircularProgress控件)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Progress/circularProgressWidget/res/demo.gif?raw=true)
+
+### PaintMeterWidget(PaintMeter控件)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Meter/paintMeterWidget/res/demo.gif?raw=true)
+
+### RadarMeterWidget(RadarMeter控件)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Meter/radarMeterWidget/res/demo.gif?raw=true)
+
+### SpeedMeterWidget(SpeedMeter控件)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Meter/speedMeterWidget/res/demo.gif?raw=true)
+
+### TimeMeterWidget(TimeMeter控件)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Meter/timeMeterWidget/res/demo.gif?raw=true)
+
