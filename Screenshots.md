@@ -4,6 +4,9 @@
 ### PictureFlowWidget(图片Cover Flow)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Widget/pictureFlowWidget/res/demo.gif?raw=true)
 
+### PictureBannerWidget(图片Banner)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Widget/pictureBannerWidget/res/demo.gif?raw=true)
+
 ### TransitionAnimationLabel (QLabel设置pixmap时过渡动画控件)
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/Label/transitionAnimationLabel/res/demo.gif?raw=true)
 
