@@ -115,3 +115,14 @@
 ### TimeMeterWidget
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Meter/timeMeterWidget/res/demo.gif?raw=true)
 
+### AnimationProgressWidget
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Meter/animationProgressWidget/res/demo.gif?raw=true)
+
+### RadiusProgressWidget
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Meter/radiusProgressWidget/res/demo.gif?raw=true)
+
+### RingsMapProgressWidget
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Meter/ringsMapProgressWidget/res/demo.gif?raw=true)
+
+### RingsProgressWidget
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Meter/ringsProgressWidget/res/demo.gif?raw=true)
