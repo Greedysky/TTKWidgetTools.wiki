@@ -14,7 +14,7 @@
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Button/toolMenuWidget/res/demo.gif?raw=true)
 
 ### CircleClickLabel
-![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Label/circleClickLabel/res/demo.jpg?raw=true)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Label/circleClickLabel/res/demo.gif?raw=true)
 
 ### CodeAreaLabel
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Label/codeAreaLabel/res/demo.gif?raw=true)
@@ -53,7 +53,7 @@
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Meter/speedMeterWidget/res/demo.gif?raw=true)
 
 ### TimeMeterWidget
-![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Meter/timeMeterWidget/res/demo.jpg?raw=true)
+![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Meter/timeMeterWidget/res/demo.gif?raw=true)
 
 ### AnimationProgressWidget
 ![Index](https://github.com/Greedysky/TTKWidgetTools/blob/master/TTKExample/Progress/animationProgressWidget/res/demo.gif?raw=true)
